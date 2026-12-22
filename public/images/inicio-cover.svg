@@ -1,0 +1,8 @@
+<svg width="900" height="700" viewBox="0 0 900 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="bg" x1="90" y1="40" x2="790" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE1E8"/><stop offset=".5" stop-color="#F4C6D8"/><stop offset="1" stop-color="#D8C2EE"/></linearGradient><radialGradient id="glow"><stop stop-color="#FFF7D8"/><stop offset="1" stop-color="#FFF7D8" stop-opacity="0"/></radialGradient></defs>
+  <rect width="900" height="700" rx="44" fill="url(#bg)"/><circle cx="650" cy="145" r="190" fill="url(#glow)"/><circle cx="650" cy="145" r="54" fill="#FFF1BB" opacity=".9"/>
+  <path d="M0 525C140 450 260 550 390 480C540 400 650 510 900 405V700H0V525Z" fill="#B989B1" opacity=".72"/><path d="M0 586C210 510 310 620 492 538C650 467 760 560 900 505V700H0V586Z" fill="#7E668F" opacity=".68"/>
+  <g fill="#fff" opacity=".75"><circle cx="120" cy="125" r="5"/><circle cx="210" cy="220" r="3"/><circle cx="770" cy="300" r="4"/><circle cx="510" cy="95" r="3"/><circle cx="360" cy="150" r="4"/></g>
+  <path d="M450 270C401 213 300 245 300 326C300 420 450 501 450 501C450 501 600 420 600 326C600 245 499 213 450 270Z" fill="#F46E92" opacity=".95"/><path d="M450 314C427 286 380 301 380 338C380 382 450 425 450 425C450 425 520 382 520 338C520 301 473 286 450 314Z" fill="#FFDCE3"/>
+  <path d="M165 600H735" stroke="#FFE7ED" stroke-width="8" stroke-linecap="round" opacity=".5"/><path d="M250 640H650" stroke="#FFE7ED" stroke-width="5" stroke-linecap="round" opacity=".4"/>
+</svg>
