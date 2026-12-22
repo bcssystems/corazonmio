@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n,t as r}from"./styles-DwfJRTtj.js";var i=e(),a=n(),o=t();a.createRoot(document.getElementById(`root`)).render(o.jsx(i.StrictMode,{children:o.jsx(r,{page:`cantame`})}));
